@@ -26,3 +26,7 @@ import {
   id       = "template-request-test"
   to       = module.repo.github_repository_vulnerability_alerts.this[each.value]
 }
+import {
+  id = "template-request-test:30169052"
+  to = module.repo.github_repository_ruleset.default
+}
